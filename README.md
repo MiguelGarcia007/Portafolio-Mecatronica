@@ -9,7 +9,7 @@ Este repositorio reúne trabajos académicos de la carrera (proyectos 1 a 3, con
 | 1 | [Regulador difuso para el electroaccionamiento de un robot manipulador](01-regulador-difuso-manipulador/) | MATLAB, Simulink, Fuzzy Logic Toolbox, Response Optimizer | Control inteligente |
 | 2 | [Ensamble y animación de una pinza robótica neumática](02-pinza-robotica-solidworks/) | SolidWorks (ensambles, relaciones mecánicas, vista explosionada) | Diseño mecánico y robótica |
 | 3 | [Análisis dimensional y cálculo de cotas tecnológicas](03-analisis-dimensional-gaspot/) | GASPOT (CAE para procesos de mecanizado) | Tecnología de fabricación |
-| 4 | [Indicadores de mantenimiento de una línea de embotellado](04-indicadores-mantenimiento-python/) | Python, pandas, NumPy, matplotlib | Mantenimiento y análisis de datos |
+| 4 | [Indicadores de mantenimiento de una línea de embotellado](04-indicadores-mantenimiento-python/) | Python, pandas, NumPy, matplotlib, pytest ([repo propio con CI](https://github.com/MiguelGarcia007/indicadores-mantenimiento-python)) | Mantenimiento y análisis de datos |
 
 <p align="center">
   <img src="02-pinza-robotica-solidworks/imagenes/fig07.png" width="48%" alt="Pinza robótica en SolidWorks">

@@ -2,6 +2,8 @@
 
 **Herramientas:** Python, pandas, NumPy, matplotlib
 
+> La versión mantenida, con pruebas automáticas (pytest) e integración continua, está en su propio repositorio: **[MiguelGarcia007/indicadores-mantenimiento-python](https://github.com/MiguelGarcia007/indicadores-mantenimiento-python)**.
+
 Herramienta que calcula los indicadores que usa un área de mantenimiento y producción para decidir **dónde actuar primero**:
 - **OEE** con sus tres factores: disponibilidad, rendimiento y calidad.
 - **MTBF y MTTR** por equipo.
